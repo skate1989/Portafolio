@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Portafolio_Enrique")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+169f01109b788567f05a1fa1f8eb9b467f6a9f52")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e1aca957b23c833e865a0c1727a084cf88d6c505")]
 [assembly: System.Reflection.AssemblyProductAttribute("Portafolio_Enrique")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Portafolio_Enrique")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
