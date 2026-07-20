@@ -1,0 +1,111 @@
+﻿@page "/"
+
+<PageTitle>Home</PageTitle>
+
+<div class="flex flex-row items-start gap-1 rounded-xl dark:bg-slate-700 bg-gray-300 max-w-full md:max-w-xs px-3 py-2 my-2">
+    <img src="icons/circle-check.svg" alt="Logo" />
+    <h1 class=" text-shadow-md md:text-lg dark:text-blue-200 text-blue-500">soluciones .NET empresariales</h1>
+</div>
+
+<div class="grid md:grid-cols-2 gap-4 p-2 my-1 ">
+    <div class="flex flex-col gap-2 h-auto w-auto">
+        <p class="text-2xl md:text-4xl font-bold dark:text-blue-200 text-blue-700 text-balance">Arquitecto de Software C# & Desarrollador Móvil</p>
+        <p class="text-sm md:text-lg dark:text-gray-300 text-gray-700 text-balance">
+            Soy un desarrollador de software con experiencia en la creación de
+            aplicaciones web y móviles utilizando tecnologías modernas. Me apasiona
+            aprender nuevas herramientas y mejorar mis habilidades para ofrecer
+            soluciones innovadoras y eficientes.
+        </p>
+        <div class="flex flex-row gap-4 rounded-lg ">
+            <NavLink href="/Proyectos"
+                     class="flex flex-row rounded border dark:border-blue-700 border-purple-700 dark:bg-blue-600 bg-purple-600 dark:hover:bg-slate-800 hover:bg-purple-400 transition-all duration-300 gap-2 p-2">
+                <span class="text-sm md:text-lg text-white cursor-pointer">Proyectos</span>
+                <img class="size-4 md:size-6" src="icons/arrow-big-right.svg" alt="Logo" />
+            </NavLink>
+            <NavLink href="/Contacto" class="flex flex-row rounded border border-blue-600 dark:bg-transparent bg-white
+               dark:hover:bg-slate-800 hover:bg-blue-600 hover:border-blue-300 transition-all duration-300 gap-2 p-2 hover:text-white">
+                <span class="text-sm md:text-lg dark:text-gray-300 text-gray-700 items-center cursor-pointer hover:text-white">Acerca de mí</span>
+            </NavLink>
+        </div>
+    </div>
+
+    <div class="flex border-2 dark:border-slate-800 border-transparent dark:bg-slate-950 bg-white size-fit p-4 justify-center gap-4 
+    rounded-lg shadow dark:hover:border-slate-700 ">
+        <img class="size-fit dark:grayscale dark:opacity-70 dark:hover:opacity-100 hover:grayscale-0 transition-all duration-500 
+        " src="images/net.webp" alt="Logo" />
+    </div>
+</div>
+
+<div class="grid md:grid-cols-3 gap-4 p-2 my-1 md:my-0">
+    <div class="flex flex-col border dark:border-slate-600 border-blue-200 dark:border-t-2 border-t-4 rounded dark:bg-slate-900 bg-white shadow p-4 gap-2">
+        <label class="text-2xl md:text-5xl font-bold dark:text-blue-200 text-blue-800">20+</label>
+        <label class="text-sm md:text-lg dark:text-gray-400 text-gray-600">Proyectos Completados</label>
+    </div>
+    <div class="flex flex-col border  dark:border-slate-600 border-green-200 dark:border-t-2 border-t-4 rounded dark:bg-slate-900 bg-white shadow p-4 gap-2">
+        <label class="text-2xl md:text-5xl font-bold dark:text-blue-200 text-green-800">6</label>
+        <label class="text-sm md:text-lg dark:text-gray-400 text-gray-600">Años de Experiencia</label>
+    </div>
+    <div class="flex flex-col border dark:border-slate-600 border-violet-200 dark:border-t-2 border-t-4 rounded dark:bg-slate-900 bg-white shadow p-4 gap-2">
+        <label class="text-2xl md:text-5xl dark:text-blue-200 text-violet-800 font-bold">.NET 8</label>
+        <label class="text-sm md:text-lg dark:text-gray-400 text-gray-600">Tecnología de Desarrollo</label>
+    </div>
+</div>
+
+<div class=" flex-col gap-4 my-2 p-7 dark:bg-transparent bg-gray-50">
+    <div class="flex flex-row items-start px-3 py-1">
+        <h1 class="text-xl md:text-3xl text-gray-500">Soluciones Multiplataforma para Empresas</h1>
+    </div>
+
+    <div class="grid md:grid-cols-4 gap-4 p-1">
+        <div class="flex flex-col border dark:border-slate-600 border-blue-200 dark:border-t-2 border-t-4 rounded dark:bg-slate-400 bg-white shadow p-4 gap-2">
+            <div class="flex dark:bg-slate-400 bg-blue-50 w-10 h-10 rounded items-center justify-center">
+                <img src="icons/apps.svg" alt="Logo" class="w-6 h-6" />
+            </div>
+            <label class="text-lg font-bold dark:text-blue-950 text-blue-800">Aplicaciones Cliente</label>
+            <label class="text-sm dark:text-gray-800 text-gray-600 text-balance">
+                Modernización de aplicaciones WinForms heredadas y desarrollo moderno
+                multiplataforma mediante .NET MAUI y Blazor Hybrid.
+            </label>
+        </div>
+        <div class="flex flex-col border dark:border-slate-600 border-violet-200 dark:border-t-2 border-t-4 rounded dark:bg-slate-400 bg-white shadow p-4 gap-2">
+            <div class="flex dark:bg-slate-400 bg-blue-50 w-10 h-10 rounded items-center justify-center">
+                <img src="icons/web.svg" alt="Logo" class="w-6 h-6" />
+            </div>
+            <label class="text-lg font-bold dark:text-violet-950 text-violet-800">Sistemas Web</label>
+            <label class="text-sm dark:text-gray-800 text-gray-600 text-balance">
+                API de ASP.NET Core de alto rendimiento y front-ends interactivos con
+                Blazor WebAssembly y Server.
+            </label>
+        </div>
+        <div class="flex flex-col border dark:border-slate-600 border-green-200 dark:border-t-2 border-t-4 rounded dark:bg-slate-400 bg-white shadow p-4 gap-2">
+            <div class="flex dark:bg-slate-400 bg-blue-50 w-10 h-10 rounded items-center justify-center">
+                <img src="icons/multi.svg" alt="Logo" class="w-6 h-6" />
+            </div>
+            <label class="text-lg font-bold dark:text-green-950 text-green-800">Multi-Plataforma</label>
+            <label class="text-sm dark:text-gray-800 text-gray-600 text-balance">
+                Diseñar arquitecturas de bases de código compartidas que se ejecutan a
+                la perfección en Windows, macOS, iOS, Android y la web.
+            </label>
+        </div>
+        <div class="flex flex-col border dark:border-slate-600 border-amber-200 dark:border-t-2 border-t-4 rounded dark:bg-slate-400 bg-white shadow p-4 gap-2">
+            <div class="flex dark:bg-slate-400 bg-blue-50 w-10 h-10 rounded items-center justify-center">
+                <img src="icons/database.svg" alt="Logo" class="w-6 h-6" />
+            </div>
+            <label class="text-lg font-bold dark:text-amber-950 text-amber-800">Bases de Datos</label>
+            <label class="text-sm dark:text-gray-800 text-gray-600 text-balance">
+                Diseñar y optimizar bases de datos para aplicaciones modernas,
+                asegurando la integridad y el rendimiento de los datos.
+            </label>
+        </div>
+    </div>
+</div>
+<div class="flex flex-row gap-1 justify-center space-x-1 md:space-x-3 items-center px-1 py-2">
+    <label class="text-xs md:text-lg dark:text-gray-300 text-gray-500 text-balance">C# / .NET 4+</label>
+    <label class="text-xs md:text-lg dark:text-gray-300 text-gray-500 text-balance">WinForms</label>
+    <label class="text-xs md:text-lg dark:text-gray-300 text-gray-500 text-balance">Blazor / ASP.NET</label>
+    <label class="text-xs md:text-lg dark:text-gray-300 text-gray-500 text-balance">MAUI / Mobile</label>
+    <label class="text-xs md:text-lg dark:text-gray-300 text-gray-500 text-balance">SQL Server / SQLBase</label>
+</div>
+
+
+   

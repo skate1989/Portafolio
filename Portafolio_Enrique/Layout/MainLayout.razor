@@ -1,0 +1,117 @@
+﻿@inherits LayoutComponentBase
+<div class="page">
+    @* <div class="sidebar">
+        <NavMenu />
+    </div> *@
+
+    <main>
+    <header class="bg-white dark:bg-slate-900 shadow">
+
+    <div class="mx-auto flex items-center justify-between p-4">
+
+        <h2 class="text-xl font-bold dark:text-purple-400 text-purple-600">
+          JE_DEV
+        </h2>
+
+        <!-- Escritorio -->
+        <nav class="hidden md:flex items-center gap-4">
+
+            <NavLink href="/"
+                     Match="NavLinkMatch.All"
+                     class="flex gap-2 px-4 py-2 border-b-2 border-transparent hover:border-purple-400">
+                <img src="icons/layout-dashboard.svg" />
+                <span class=" dark:text-purple-400 text-purple-600">Inicio</span>
+            </NavLink>
+
+            <NavLink href="/Proyectos"
+                     class="flex gap-2 px-4 py-2 border-b-2 border-transparent hover:border-purple-400">
+                <img src="icons/boxes.svg" />
+                <span class="dark:text-purple-400 text-purple-600">Proyectos</span>
+            </NavLink>
+
+            <NavLink href="/Contacto"
+                     class="flex gap-2 px-4 py-2 border-b-2 border-transparent hover:border-purple-400">
+                <img src="icons/user.svg" />
+                <span class="dark:text-purple-400 text-purple-600">Acerca de mí</span>
+            </NavLink>
+
+        </nav>
+
+        <!-- Botón móvil -->
+        <button class="md:hidden"
+                @onclick="ToggleMenu">
+            <img src="icons/square-menu.svg"
+                 class="w-8 h-8" />
+        </button>
+
+    </div>
+
+    @if (menuOpen)
+    {
+        <nav class="md:hidden flex flex-col border-t dark:border-slate-700">
+
+            <NavLink href="/"
+                     @onclick="ToggleMenu"
+                     class="px-6 py-4 hover:bg-gray-100 dark:hover:bg-slate-800 dark:text-purple-400 text-purple-600">
+                <span class=" dark:text-purple-400 text-purple-600">Inicio</span>
+            </NavLink>
+
+            <NavLink href="/Proyectos"
+                     @onclick="ToggleMenu"
+                     class="px-6 py-4 hover:bg-gray-100 dark:hover:bg-slate-800 dark:text-purple-400 text-purple-600">
+                <span class="dark:text-purple-400 text-purple-600">Proyectos</span>
+            </NavLink>
+
+            <NavLink href="/Contacto"
+                     @onclick="ToggleMenu"
+                     class="px-6 py-4 hover:bg-gray-100 dark:hover:bg-slate-800 dark:text-purple-400 text-purple-600">
+                 <span class="dark:text-purple-400 text-purple-600">Acerca de mí</span>
+            </NavLink>
+
+        </nav>
+    }
+</header>
+
+            <article class="mx-auto px-4">
+                @Body
+            </article>
+
+            <footer class="dark:bg-slate-900 bg-white shadow mt-10">
+                <div class="flex items-center justify-center mx-auto">
+                    <NavLink href="https://github.com/skate1989?tab=repositories"
+                             class="flex gap-2 p-2 m-4 bg-black rounded-full hover:scale-130 transition-transform duration-300">
+                        <svg width="20" height="20" >
+                            <use xlink:href="./assets/sprite.svg#github" />
+                        </svg>
+                        @* <span
+                        class="font-medium dark:text-blue-200 text-blue-400 active:text-gray-900 underline">Github</span> *@
+                    </NavLink>
+                    <NavLink href="https://www.linkedin.com/in/jose-enrique-martinez-hernandez-475010216"
+                             class="flex gap-2 p-2 m-4 dark:bg-blue-50 bg-blue-100 rounded-full hover:scale-130 transition-transform duration-300">
+                        <svg width="22" height="22">
+                            <use xlink:href="./assets/sprite.svg#linkedin" />
+                        </svg>
+                        @* <span
+                        class="font-normal dark:text-blue-200 text-blue-400 active:text-gray-900 underline">LinkedIn</span> *@
+                    </NavLink>
+                </div>
+                <div class="flex justify-center items-center">
+                        <span class="dark:text-gray-300 text-gray-500 text-sm">
+                        © 2026 Jose Enrique. Todos los derechos
+                        reservados.
+                        </span>
+                    </div>
+                </footer>
+            </main>
+        </div>
+
+@code {
+
+    private bool menuOpen;
+
+    private void ToggleMenu()
+    {
+        menuOpen = !menuOpen;
+    }
+
+}

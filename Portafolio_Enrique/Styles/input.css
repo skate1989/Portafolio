@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+/* Escanear todo el proyecto */
+@source "../**/*.razor";
+@source "../**/*.html";
+@source "../**/*.cshtml";
