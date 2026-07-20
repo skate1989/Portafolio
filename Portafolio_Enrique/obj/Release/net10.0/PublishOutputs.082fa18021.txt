@@ -1,0 +1,5 @@
+/Volumes/Desarrollo/MacOs/Blazor/Portafolio_Enrique/Portafolio_Enrique/bin/Release/net10.0/publish/wwwroot/index.html
+/Volumes/Desarrollo/MacOs/Blazor/Portafolio_Enrique/Portafolio_Enrique/bin/Release/net10.0/publish/package-lock.json
+/Volumes/Desarrollo/MacOs/Blazor/Portafolio_Enrique/Portafolio_Enrique/bin/Release/net10.0/publish/Portafolio_Enrique.runtimeconfig.json
+/Volumes/Desarrollo/MacOs/Blazor/Portafolio_Enrique/Portafolio_Enrique/bin/Release/net10.0/publish/dotnet.js
+/Volumes/Desarrollo/MacOs/Blazor/Portafolio_Enrique/Portafolio_Enrique/bin/Release/net10.0/publish/web.config

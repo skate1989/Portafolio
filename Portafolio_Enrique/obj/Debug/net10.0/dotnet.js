@@ -5,7 +5,7 @@ var e=!1;const t=async()=>WebAssembly.validate(new Uint8Array([0,97,115,109,1,0,
   "mainAssemblyName": "Portafolio_Enrique",
   "applicationEnvironment": "Development",
   "resources": {
-    "hash": "sha256-gWGyts1vKG8gARacIsgQ3aj5myBpyQpY0qJV47T3Bfk=",
+    "hash": "sha256-jB+6MhZD2mPh2WqlgWVEZjUJj2m+QmRaD8tcvOc8zAg=",
     "jsModuleNative": [
       {
         "name": "dotnet.native.cs8mcre4gh.js"
@@ -1039,15 +1039,15 @@ var e=!1;const t=async()=>WebAssembly.validate(new Uint8Array([0,97,115,109,1,0,
       },
       {
         "virtualPath": "Portafolio_Enrique.wasm",
-        "name": "Portafolio_Enrique.73eseqoocy.wasm",
-        "integrity": "sha256-UyyDFYCO6IQbXmImtfAlEchdsuw1sZknlQ4WxboqwqU="
+        "name": "Portafolio_Enrique.u54lgtwdwh.wasm",
+        "integrity": "sha256-rhNz95L5VAGaOp/6mooV6E+3bu/3JC94RHoUIiby77M="
       }
     ],
     "pdb": [
       {
         "virtualPath": "Portafolio_Enrique.pdb",
-        "name": "Portafolio_Enrique.6pr063i9r4.pdb",
-        "integrity": "sha256-xmEbbebXGXL277iWnPxyb1A+X+z2YEpRKR1yH13EjmI="
+        "name": "Portafolio_Enrique.am4yhl2xh0.pdb",
+        "integrity": "sha256-Hi+/xaAQw23Mp6brz93zyG4mbPm15q+0ThItRhcJ33s="
       }
     ],
     "libraryInitializers": [
